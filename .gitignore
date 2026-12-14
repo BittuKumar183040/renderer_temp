@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment files (keep the examples)
+.env
+.env.*
+!.env.example
+
+# Uploaded models (keep the folder)
+Backend/uploads/*
+!Backend/uploads/.gitkeep
+
+# Logs and caches
+*.log
+npm-debug.log*
+.vite/
+coverage/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.freebuff
